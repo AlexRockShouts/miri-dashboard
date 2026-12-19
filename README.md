@@ -107,5 +107,9 @@ If you don't have `make` installed:
 - `src/lib/utils.ts`: Core utilities and TypeScript helpers.
 - `Makefile`: Centralized task management.
 
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc). See [LICENSE](LICENSE) for the full terms.
+
 ---
 Built with ❤️ for the Miri Ecosystem.
